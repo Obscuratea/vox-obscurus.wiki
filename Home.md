@@ -4,8 +4,6 @@ Vox is an audio mixer and router for Linux, built on PipeWire. It takes your mic
 
 ![Vox mixer](https://raw.githubusercontent.com/Obscuratea/vox-obscurus/main/docs/screenshots/mixer.png)
 
-*Some screenshots in this wiki are from an older version. The layout is the same, but "Listen" and "Send" are now called "A busses" and "B busses".*
-
 ## Start here
 
 1. [Installation](Installation): AppImage, Arch package or NixOS flake

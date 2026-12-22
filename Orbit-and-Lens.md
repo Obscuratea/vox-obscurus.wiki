@@ -2,6 +2,8 @@
 
 **Orbit** draws the mixer as a map: inputs on the left, busses on the right, and a beam for every route between them. Beams brighten as sound passes through. Switch to it with **Orbit** in the top bar. It isn't available in windows narrower than 640 pixels, which show rows instead.
 
+![Orbit](https://raw.githubusercontent.com/Obscuratea/vox-obscurus/main/docs/screenshots/orbit.png)
+
 ## Mouse controls
 
 | Do this | To |
@@ -28,5 +30,7 @@ The card on the right shows the picked channel's level, mute, solo or record, it
 ## Lens
 
 Lens fills the page with one channel: a large level dial, its routing, and its effects as tiles. Click a tile to see that effect's controls. Press the back button, **Field**, to return to Orbit.
+
+![Lens on the mic](https://raw.githubusercontent.com/Obscuratea/vox-obscurus/main/docs/screenshots/lens.png)
 
 The dial works like a ring in Orbit: drag or scroll for level, double-click for 0 dB, right-click to mute.

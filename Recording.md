@@ -2,7 +2,7 @@
 
 Vox records **busses**. Press **●** on a bus, or **Record** in its inspector, and press it again to stop. You can record several busses at once, each to its own file.
 
-While recording, the status bar shows `REC` with the time, and the tray icon changes to a red dot.
+While recording, the status bar shows `REC` with the time, and the tray icon changes to a red dot. You can turn the dot off in **Settings → Recording**.
 
 ## What gets recorded
 

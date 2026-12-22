@@ -13,6 +13,8 @@ To do it just once, open a virtual input's inspector and press **Use as the syst
 1. In the Classic look, click the virtual input the program is playing into. It is listed under **Playing here**. A program that plays straight to a sound card is under **Playing elsewhere**.
 2. Drag the program onto another virtual input's strip.
 
+![Programs in the inspector](https://raw.githubusercontent.com/Obscuratea/vox-obscurus/main/docs/screenshots/programs.png)
+
 Vox remembers the move by the program's name, so its new streams go there too, even after a restart.
 
 To undo it, press the **back arrow** beside the program, or drag it out of the list and let go away from any strip. Vox forgets the move and the program goes back to its usual output.
