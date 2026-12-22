@@ -1,0 +1,1 @@
+[Releases](https://github.com/Obscuratea/vox-obscurus/releases) · [Issues](https://github.com/Obscuratea/vox-obscurus/issues) · [Discord](https://discord.gg/uqV26sCQFq) · [Ko-fi](https://ko-fi.com/obscuratea) · Not affiliated with VB-Audio
